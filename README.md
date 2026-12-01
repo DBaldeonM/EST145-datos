@@ -19,16 +19,16 @@ print_labels(enaho2025_mod05$P511A)   # qué significa cada código
 
 | Archivo | Encuesta | Unidad estadística |
 |---|---|---|
-| `enaho2025_mod02.sav` | ENAHO 2025, módulo 02: miembros del hogar | Persona (miembro del hogar) |
-| `enaho2025_mod03.sav` | ENAHO 2025, módulo 03: educación | Persona de 3 años a más |
-| `enaho2025_mod04.sav` | ENAHO 2025, módulo 04: salud | Persona |
-| `enaho2025_mod05.sav` | ENAHO 2025, módulo 05: empleo e ingresos | Persona de 14 años a más |
+| `enaho2025_mod02.sav` | ENAHO 2025, módulo 02: características de los miembros del hogar | Persona miembro del hogar |
+| `enaho2025_mod03.sav` | ENAHO 2025, módulo 03: educación | Persona miembro del hogar de 3 años a más |
+| `enaho2025_mod04.sav` | ENAHO 2025, módulo 04: salud | Persona miembro del hogar |
+| `enaho2025_mod05.sav` | ENAHO 2025, módulo 05: empleo e ingresos | Persona miembro del hogar de 14 años a más |
 | `enaho2025_sumaria.sav` | ENAHO 2025, sumaria (módulo 34) | Hogar |
-| `enaho2025_mod85.sav` | ENAHO 2025, módulo 85: gobernabilidad | Persona de 18 años a más |
-| `endes2025_salud.sav` | ENDES 2025, cuestionario de salud (CSALUD01) | Persona de 15 años a más |
+| `enaho2025_mod85.sav` | ENAHO 2025, módulo 85: gobernabilidad, democracia y transparencia | Persona de 18 años a más (una por hogar) |
+| `endes2025_salud.sav` | ENDES 2025, cuestionario de salud (CSALUD01) | Persona de 15 años a más seleccionada en el hogar |
 | `endes2025_ninos.sav` | ENDES 2025, hemoglobina y anemia (RECH6) | Niña o niño menor de 5 años |
-| `enapres2025_cap400.sav` | ENAPRES 2025, capítulo 400: seguridad ciudadana | Persona de 15 años a más (área urbana) |
-| `enut2024_limpieza.sav` | ENUT 2024, diario de actividades (día de semana): solo los intervalos dedicados a limpiar la vivienda | Intervalo de 10 minutos de una persona |
+| `enapres2025_cap400.sav` | ENAPRES 2025, capítulo 400: seguridad ciudadana | Persona de 15 años a más que reside en área urbana |
+| `enut2024_limpieza.sav` | ENUT 2024, diario de actividades (día de semana): solo los intervalos dedicados a limpiar la vivienda | Persona que llena el diario (cada fila es un intervalo de 10 minutos de esa persona) |
 
 ## Notas
 
