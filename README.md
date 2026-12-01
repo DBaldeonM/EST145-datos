@@ -6,8 +6,8 @@ Formato SPSS (.sav): cada columna trae su descripción y las etiquetas de sus c�
 ```r
 library(haven)   # install.packages("haven") solo la primera vez
 url = "https://raw.githubusercontent.com/DBaldeonM/EST145-datos/main/"
-enaho05 = read_sav(paste0(url, "enaho2025_mod05.sav"))
-print_labels(enaho05$P511A)   # qué significa cada código
+enaho2025_mod05 = read_sav(paste0(url, "enaho2025_mod05.sav"))   # el objeto se llama como el archivo
+print_labels(enaho2025_mod05$P511A)   # qué significa cada código
 ```
 
 ## Diccionario
