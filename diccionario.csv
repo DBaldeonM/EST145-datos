@@ -1,0 +1,97 @@
+base,columna,descripcion,codigos
+enaho2025_mod02.sav,CONGLOME,Numero de conglomerado,
+enaho2025_mod02.sav,VIVIENDA,Numero de seleccion de la vivienda,
+enaho2025_mod02.sav,HOGAR,Numero secuencial del Hogar,
+enaho2025_mod02.sav,CODPERSO,Numero de orden de la persona,
+enaho2025_mod02.sav,DOMINIO,Dominio geografico,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_mod02.sav,ESTRATO,Estrato geografico,1 =  De 500 000 a mas habitantes; 2 =  De 100 000 a 499 999 habitantes; 3 =  De 50 000 a 99 999 habitantes; 4 =  De 20 000 a 49 999 habitantes; 5 = De 2 000 a 19 999 habitantes; 6 =  De 500 a 1 999 habitantes; 7 = Area de Empadronamiento Rural (AER) Compuesto; 8 = Area de Empadronamiento Rural (AER) Simple
+enaho2025_mod02.sav,P203,Cual es la relacion de parentesco con el jefe(a) del hogar,0 = Panel; 1 = Jefe/Jefa; 2 = Esposo(a)/compañero(a); 3 = Hijo(a)/Hijastro(a); 4 = Yerno/Nuera; 5 = Nieto(a); 6 = Padres/Suegros; 7 = Otros parientes; 8 = Trabajador Hogar; 9 = Pensionista; 10 = Otros no parientes; 11 = Hermano(a)
+enaho2025_mod02.sav,P204,Es miembro del hogar,1 = Si; 2 = No
+enaho2025_mod02.sav,P207,Sexo,1 = Hombre; 2 = Mujer
+enaho2025_mod02.sav,P208A,Que edad tiene en años cumplidos (En años),
+enaho2025_mod02.sav,P209,Cual es su estado civil o conyugal,1 = Conviviente; 2 = Casado(a); 3 = Viudo(a); 4 = Divorciado(a); 5 = Separado(a); 6 = Soltero(a)
+enaho2025_mod03.sav,CONGLOME,N° de conglomerado,
+enaho2025_mod03.sav,VIVIENDA, N° de seleccion de la vivienda,
+enaho2025_mod03.sav,HOGAR, N° secuencial del hogar,
+enaho2025_mod03.sav,CODPERSO,Codigo de la persona,
+enaho2025_mod03.sav,DOMINIO,Dominio geografico,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_mod03.sav,ESTRATO,Estrato geografico,1 = De 500 000 a mas habitantes; 2 = De 100 000 a 499 999 habitantes; 3 = De 50 000 a 99 999 habitantes; 4 = De 20 000 a 49 999 habitantes; 5 = De 2 000 a 19 999 habitantes; 6 = De 500 a 1 999 habitantes; 7 = Area de Empadronamiento Rural (AER) Compuesto; 8 = Area de Empadronamiento Rural (AER) Simple
+enaho2025_mod03.sav,P203,Cual es la relacion de parentesco con el jefe(a) del hogar,0 = Panel; 1 = Jefe/Jefa; 2 = Esposo(a)/compañero(a); 3 = Hijo(a)/Hijastro(a); 4 = Yerno/Nuera; 5 = Nieto(a); 6 = Padres/Suegros; 7 = Otros parientes; 8 = Trabajador Hogar; 9 = Pensionista; 10 = Otros no parientes; 11 = Hermano(a)
+enaho2025_mod03.sav,P207,Sexo,1 = Hombre; 2 = Mujer
+enaho2025_mod03.sav,P208A,Que edad tiene en años cumplidos,
+enaho2025_mod03.sav,P300A,Cual es el Idioma o lengua materna que aprendio en su niñez,1 = Quechua; 2 = Aimara; 3 = Otra lengua nativa; 4 = Castellano; 6 = Portugues; 7 = Otra lengua extranjera; 8 = No escucha/no habla; 9 = Lengua de señas peruanas; 10 = Ashaninka; 11 = Awajun/Aguarun; 12 = Shipibo – Konibo; 13 = Shawi/Chayahuita; 14 = Matsigenka/Machiguenga; 15 = Achuar
+enaho2025_mod03.sav,P301A,Cual es el ultimo año o grado de estudios y nivel que aprobo Nivel,1 = Sin nivel; 2 = Educacion inicial; 3 = Primaria incompleta; 4 = Primaria completa; 5 = Secundaria incompleta; 6 = Secundaria completa; 7 = Superior no univ. Incompleta; 8 = Superior no univ. completa; 9 = Superior univ. incompleta; 10 = Superior univ. completa; 11 = Maestria / Doctorado; 12 = Basica especial
+enaho2025_mod04.sav,CONGLOME,Numero de conglomerado,
+enaho2025_mod04.sav,VIVIENDA,Numero de seleccion de vivienda,
+enaho2025_mod04.sav,HOGAR,Numero secuencial del Hogar,
+enaho2025_mod04.sav,CODPERSO,Codigo de la persona,
+enaho2025_mod04.sav,DOMINIO,Dominio geografico,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_mod04.sav,ESTRATO,Estrato geografico,1 = De 500 000 a mas habitantes; 2 = De 100 000 a 499 999 habitantes; 3 = De 50 000 a 99 999 habitantes; 4 = De 20 000 a 49 999 habitantes; 5 = De 2 000 a 19 999 habitantes; 6 = De 500 a 1 999 habitantes; 7 = Area de Empadronamiento Rural (AER) Compuesto; 8 = Area de Empadronamiento Rural (AER) Simple
+enaho2025_mod04.sav,P203,Cual es la relacion de parentesco con el jefe(a) del hogar,0 = Panel; 1 = Jefe/Jefa; 2 = Esposo(a)/compañero(a); 3 = Hijo(a)/Hijastro(a); 4 = Yerno/Nuera; 5 = Nieto(a); 6 = Padres/Suegros; 7 = Otros parientes; 8 = Trabajador Hogar; 9 = Pensionista; 10 = Otros no parientes; 11 = Hermano(a)
+enaho2025_mod04.sav,P207,Sexo,1 = Hombre; 2 = Mujer
+enaho2025_mod04.sav,P208A,Que edad tiene en años cumplidos,
+enaho2025_mod04.sav,P401,Padece de alguna enfermedad o malestar cronico,1 = Si; 2 = No
+enaho2025_mod04.sav,P4195,El sistema de prestacion de seguro de salud al cual esta afiliado.: Seguro integral de salud (SIS),1 = Seguro Integral de Salud (SIS); 2 = No
+enaho2025_mod04.sav,P41601,Cuanto fue el monto total por la compra..: Consulta,
+enaho2025_mod05.sav,CONGLOME,N° de Conglomerado,
+enaho2025_mod05.sav,VIVIENDA,N° de Seleccion de Vivienda,
+enaho2025_mod05.sav,HOGAR,N° secuencial del Hogar,
+enaho2025_mod05.sav,CODPERSO,N° de orden de la persona,
+enaho2025_mod05.sav,DOMINIO,Dominio Geografico,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_mod05.sav,ESTRATO,Estrato Geografico,1 = De 500 000 a mas habitantes; 2 = De 100 000 a 499 999 habitantes; 3 = De 50 000 a 99 999 habitantes; 4 = De 20 000 a 49 999 habitantes; 5 = De 2 000 a 19 999 habitantes; 6 = De 500 a 1 999 habitantes; 7 = Area de Empadronamiento Rural (AER) Compuesto; 8 = Area de Empadronamiento Rural (AER) Simple
+enaho2025_mod05.sav,P203,Relacion de parentesco con el jefe(a) del hogar,0 = Panel; 1 = Jefe/Jefa; 2 = Esposo(a)/compañero(a); 3 = Hijo(a)/Hijastro(a); 4 = Yerno/Nuera; 5 = Nieto(a); 6 = Padres/Suegros; 7 = Otros parientes; 8 = Trabajador Hogar; 9 = Pensionista; 10 = Otros no parientes; 11 = Hermano(a)
+enaho2025_mod05.sav,P207,Sexo,1 = Hombre; 2 = Mujer
+enaho2025_mod05.sav,P208A,Que edad tiene en años cumplidos,
+enaho2025_mod05.sav,OCU500,Indicador de la PEA,1 = Ocupado; 2 = Desocupado abierto; 3 = Desocupado oculto; 4 = No PEA
+enaho2025_mod05.sav,P507,Ud. se desempeño en su ocupacion pral. o negocio como:,1 = Empleador o patrono; 2 = Trabajador Independiente; 3 = Empleado; 4 = Obrero; 5 = Trabajador Familiar No Remunerado; 6 = Trabajador del Hogar; 7 = Otro
+enaho2025_mod05.sav,P510,"En su ocupacion pral., Ud. trabajo para:","1 = FFAA, PNP (Militares); 2 = Administracion Publica; 3 = Empresa Publica; 5 = Empresas especiales de servicios (SERVICE); 6 = Empresa o Patrono Privado; 7 = Otra"
+enaho2025_mod05.sav,P511A,Bajo que tipo de contrato,"1 = Contrato indefinido, nombrado, permanente; 2 = Contrato a plazo fijo (Sujeto a modalidad); 3 = Esta en periodo de prueba; 4 = Convenios de Formacion Laboral Juvenil /Practicas Pre-profesionales; 5 = Contrato por locacion de servicios (Honorarios profesionales, RUC), SNP; 6 = Regimen Especial de Contratacion Administrativa (CAS); 7 = Sin contrato; 8 = Otro"
+enaho2025_mod05.sav,P513T,"Cuantas horas trabajo la semana pasada, en su ocupacion pral., el dia: Total",
+enaho2025_mod05.sav,I524A1,(Imputado) Cuanto fue su ingreso total . incluyendo  hora extra etc. - Monto S/. - Ingreso Total,
+enaho2025_sumaria.sav,CONGLOME,conglomerado,
+enaho2025_sumaria.sav,VIVIENDA,número de selección de la vivienda,
+enaho2025_sumaria.sav,HOGAR,hogar,
+enaho2025_sumaria.sav,DOMINIO,dominio,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_sumaria.sav,ESTRATO,estrato geografico,"1 = De 500,000 a más habitantes; 2 = De 100,000 a 499,999 habitantes; 3 = De 50,000 a 99,999 habitantes; 4 = De 20,000 a 49,999 habitantes; 5 = De 2,000 a 19,999 habitantes; 6 = De 500 a 1,999 habitantes; 7 = Área de Empadronamiento Rural (AER) Compuesto; 8 = Área de Empadronamiento Rural (AER) Simple"
+enaho2025_sumaria.sav,MIEPERHO,total de miembros del hogar,
+enaho2025_sumaria.sav,PERCEPHO,total de perceptores de ingresos,
+enaho2025_sumaria.sav,POBREZA,Pobreza,1 = Pobre Extremo; 2 = Pobre No Extremo; 3 = No Pobre
+enaho2025_mod85.sav,CONGLOME,Numero de Conglomerado,
+enaho2025_mod85.sav,VIVIENDA,Numero de Seleccion de la Vivienda,
+enaho2025_mod85.sav,HOGAR,Numero secuencial del Hogar,
+enaho2025_mod85.sav,CODPERSO,Numero de orden de la persona,
+enaho2025_mod85.sav,DOMINIO,Dominio Geografico,1 = Costa Norte; 2 = Costa Centro; 3 = Costa Sur; 4 = Sierra Norte; 5 = Sierra Centro; 6 = Sierra Sur; 7 = Selva; 8 = Lima Metropolitana
+enaho2025_mod85.sav,ESTRATO,Estrato Geografico,1 =  De 500 000 a mas habitantes; 2 =  De 100 000 a 499 999 habitantes; 3 =  De 50 000 a 99 999 habitantes; 4 =  De 20 000 a 49 999 habitantes; 5 = De 2 000 a 19 999 habitantes; 6 = De 500 a 1 999 habitantes; 7 = Area de Empadronamiento Rural (AER) Compuesto; 8 = Area de Empadronamiento Rural (AER) Simple
+enaho2025_mod85.sav,P1_12,"Actualmente, Tiene Ud. confianza en instituciones : El Congreso de la Republica",1 = Nada; 2 = Poco; 3 = Suficiente; 4 = Bastante; 5 = NO SABE
+endes2025_salud.sav,HHID,,
+endes2025_salud.sav,QSSEXO,Sexo de la persona seleccionada,1 = Hombre; 2 = Mujer
+endes2025_salud.sav,QS23,Años cumplidos,97 = 97 o más años
+endes2025_salud.sav,QS213U,Cuántos días consumió frutas - Unidad,1 = Número de días; 3 = No comió; 8 = No sabe/No recuerda
+endes2025_salud.sav,QS213C,,
+endes2025_salud.sav,QS900,,
+endes2025_salud.sav,QS901,,
+endes2025_salud.sav,QS902,Resultado medición antropométrica,1 = Medido(a); 2 = No presente; 3 = Rechazo; 4 = Fue evaluada en C. Hogar; 5 = Medido(a) parcialmente; 6 = Otro
+endes2025_salud.sav,HV024,Región,1 = Amazonas; 2 = Ancash; 3 = Apurimac; 4 = Arequipa; 5 = Ayacucho; 6 = Cajamarca; 7 = Callao; 8 = Cusco; 9 = Huancavelica; 10 = Huanuco; 11 = Ica; 12 = Junin; 13 = La Libertad; 14 = Lambayeque; 15 = Lima; 16 = Loreto; 17 = Madre de Dios; 18 = Moquegua; 19 = Pasco; 20 = Piura; 21 = Puno; 22 = San Martin; 23 = Tacna; 24 = Tumbes; 25 = Ucayali
+endes2025_salud.sav,HV025,Área de residencia,1 = Urbano; 2 = Rural
+endes2025_salud.sav,SREGION,Región natural,1 = Lima Metropolitana; 2 = Resto Costa; 3 = Sierra; 4 = Selva
+endes2025_ninos.sav,HHID,,
+endes2025_ninos.sav,HC1,,
+endes2025_ninos.sav,HC55,Resultado de medir (hemoglobina),0 = Medido; 3 = No presente; 4 = Rechazó; 6 = Otro
+endes2025_ninos.sav,HC56A,,
+endes2025_ninos.sav,HC57A,Nivel de anemia NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,1 = Grave; 2 = Moderada; 3 = Leve; 4 = Sin anemia
+endes2025_ninos.sav,HV024,Región,1 = Amazonas; 2 = Ancash; 3 = Apurimac; 4 = Arequipa; 5 = Ayacucho; 6 = Cajamarca; 7 = Callao; 8 = Cusco; 9 = Huancavelica; 10 = Huanuco; 11 = Ica; 12 = Junin; 13 = La Libertad; 14 = Lambayeque; 15 = Lima; 16 = Loreto; 17 = Madre de Dios; 18 = Moquegua; 19 = Pasco; 20 = Piura; 21 = Puno; 22 = San Martin; 23 = Tacna; 24 = Tumbes; 25 = Ucayali
+endes2025_ninos.sav,HV025,Área de residencia,1 = Urbano; 2 = Rural
+endes2025_ninos.sav,SREGION,Región natural,1 = Lima Metropolitana; 2 = Resto Costa; 3 = Sierra; 4 = Selva
+enapres2025_cap400.sav,NOMBREDD,NOMBRE DE DEPARTAMENTO,
+enapres2025_cap400.sav,NOMBREPP,NOMBRE DE LA PROVINCIA,
+enapres2025_cap400.sav,P207,SEXO,1 = Hombre; 2 = Mujer
+enapres2025_cap400.sav,P208_A,¿CUÁNTOS AÑOS CUMPLIDOS TIENE? AÑOS,
+enapres2025_cap400.sav,P403,"EN SU ZONA O BARRIO, ¿SE SIENTE:",1 = Muy inseguro?; 2 = Inseguro?; 3 = Seguro?; 4 = Muy seguro?
+enapres2025_cap400.sav,P424_9,"EN LOS <c3><9a>LTIMOS 12 MESES, <c2><bf>USTED HA SIDO V<c3><8d>CTIMA DE: Robo de dinero, cartera, celular, etc.?",1 = S<c3><ad>; 2 = No; 3 = No tiene
+enut2024_limpieza.sav,ID,IDENTIFICADOR - CLAVE INFORMÁTICA,
+enut2024_limpieza.sav,HOGAR,HOGAR Nº,
+enut2024_limpieza.sav,P201,201. N° DE ORDEN,
+enut2024_limpieza.sav,NOMBREDD,NOMBRE DE DEPARTAMENTO,
+enut2024_limpieza.sav,NOMBREPP,NOMBRE DE PROVINCIA,
+enut2024_limpieza.sav,HORA_ID,HORA,
+enut2024_limpieza.sav,P600_DSEM_ACT1,600. DÍA DE SEMANA_ACTIVIDAD 1,"10 = Otras actividades productivas; 12 = Trabajo en formación no remunerado; 13 = Búsqueda de trabajo o inicio de un negocio; 14 = Traslados de ida y vuelta al trabajo; 62 = Traslados para actividades de estudio; 81 = Leer libros, revistas, periódicos u otro material por cualquier medio; 82 = Ver televisión o videos exclusivamente; 83 = Escuchar radio u otros medios de audio exclusivamente; 84 = Utilizar computadora, tableta o celular (video o audio, Internet, descarga de ar; 111 = Trabajo asalariado; 112 = Trabajo como empleador o patrón; 113 = Trabajo por cuenta propia; 114 = Trabajo de auxiliares o familiares no remunerado; 210 = Otras actividades primarias para el autoconsumo; 211 = Cuidado de la milpa, parcela, huerto o similares; 212 = Recolección de productos agrícolas silvestres; 213 = Cría y cuidado de animales y productos derivados; 214 = Caza, pesca y recolección de productos silvícolas silvestres, excepto leña; 215 = Recolección de leña; 216 = Acarreo de agua; 217 = Aprovechamiento de minas y canteras; 218 = Compras y traslados relacionados con actividades de autoconsumo de bienes; 220 = Elaboración de otros productos de actividades no primarias (cerámica, muebles,ca; 221 = Preparación de conservas de productos alimenticios y de bebidas; 222 = Confección de prendas de vestir, de otros productos textiles y de zapatos; 230 = Otras actividades de construcción para uso final propio; 231 = Construcción de viviendas y otras edificaciones para uso final propio; 232 = Compras y traslados relacionados con la construcción de uso final propio; 310 = Otras actividades de preparación y servicio de comida; 311 = Cocinar y preparar alimentos y bebidas; 312 = Servir los alimentos y limpiar el lugar donde se comió; 313 = Lavar la vajilla y limpiar el lugar donde se cocinó; 314 = Llevar comida a algún integrante del hogar a su trabajo, escuela u otro lugar; 320 = Otras actividades de limpieza de la vivienda; 321 = Limpiar la vivienda; 322 = Tirar, separar o reciclar la basura; 330 = Otras actividades de limpieza y cuidado de ropa y calzado; 331 = Lavar y secar ropa a mano o a máquina; 332 = Planchar o guardar la ropa; 333 = Reparación y arreglos menores de ropa y textiles; 334 = Limpieza y mantenimiento de calzado; 335 = Llevar a lavar, planchar o reparar ropa o calzado o recogerlos; 340 = Otras actividades de mantenimiento, instalación y reparaciones menores de bienes; 341 = Mantenimiento, instalaciones y reparaciones menores de la vivienda; 342 = Mantenimiento y reparaciones menores de bienes del hogar y efectos personales; 343 = Limpieza, mantenimiento y reparaciones menores de vehículos de uso propio del ho; 350 = Otras actividades de administración para el propio hogar; 351 = Hacer trámites y pagar servicios (incluye traslados); 352 = Organizar documentos y presupuestos; 360 = Otras compras de bienes; 361 = Comprar comida y otros bienes para el hogar; 362 = Comprar ropa, calzado u otros bienes para los miembros del hogar; 363 = Comprar vehículos e inmuebles; 371 = Cuidar mascotas; 372 = Cuidar plantas; 410 = Otras actividades de cuidado y apoyo a miembros del hogar de 0 a 14 años; 412 = Cuidado temporal de salud a miembros del hogar de 0 a 14 años; 420 = Otras actividades de cuidado y apoyo a miembros del hogar de 15 a 59 años; 421 = Cuidado y apoyo a miembros del hogar de 15 a 59 años; 422 = Cuidado temporal de salud a miembros del hogar de 15 a 59 años; 430 = Otras actividades de cuidado y apoyo a miembros del hogar de 60 años y más; 431 = Cuidado y apoyo a miembros del hogar de 60 años y más; 432 = Cuidado temporal de salud a miembros del hogar de 60 años y más; 440 = Otras actividades de cuidado a miembros del hogar con discapacidad o dependencia; 510 = Otras actividades no remuneradas de ayuda a otros hogares; 511 = Quehaceres domésticos no remunerado para otros hogares; 512 = Trabajo de cuidado no remunerado a personas de otros hogares; 520 = Otro trabajo no remunerado de apoyo a la comunidad; 521 = Trabajo no remunerado para mejora de la comunidad; 522 = Trabajo no remunerado para la vida social de la comunidad; 530 = Otras actividades de trabajo voluntario; 531 = Trabajo voluntario en actividades de salud; 532 = Trabajo voluntario en actividades de educación; 610 = Otras actividades de estudio; 611 = Asistir a clases en el sistema educativo; 612 = Educación a distancia y educación extracurricular; 613 = Estudiar, hacer tareas e investigaciones; 614 = Actividades de aprendizaje y estudio complementarias; 710 = Otras actividades de convivencia social; 711 = Convivencia con familia, amigos u otras personas; 712 = Asistir a celebraciones comunitarias, cívicas o religiosas; 720 = Otras actividades relacionadas con asistencia a eventos culturales, de entreteni; 721 = Asistir a eventos culturales; 722 = Asistir a eventos de entretenimiento; 723 = Asistir a eventos deportivos; 730 = Otras actividades de participación en juegos y aficiones; 731 = Artes plásticas, gráficas, literarias o escénicas; 732 = Juegos de mesa, de azar y otros; 740 = Otras actividades de práctica deportiva y ejercicio físico; 741 = Practicar algún deporte; 742 = Hacer ejercicio físico; 910 = Otras actividades personales (relaciones sexuales entre otras); 911 = Limpieza y arreglo personal; 912 = Cuidado de la salud (incluye traslados); 913 = Descansar, orar o meditar; 921 = Comer y beber; 922 = Dormir; 4111 = Dar de comer a miembros del hogar de 0 a 14 años; 4112 = Cargar y acostar a miembros del hogar de 0 a 14 años; 4113 = Bañar, asear o arreglar a miembros del hogar de 0 a 14 años; 4114 = Jugar, conversar o leer con miembros del hogar de 0 a 14 años; 4115 = Estar pendiente de miembros del hogar de 0 a 14 años; 4131 = Apoyo en tareas escolares a miembros del hogar de 0 a 14 años; 4132 = Asistir a juntas, festivales u otras actividades de apoyo escolar o de aprendiza; 4140 = Acompañamiento y traslados a cualquier otro lugar a miembros del hogar de 0 a 14; 4141 = Acompañamiento y traslados a guarderías o centros de enseñanza a miembros del ho; 4142 = Acompañamiento y traslados a centros de atención de salud a miembros del hogar d; 4230 = Acompañamiento y traslados a cualquier otro lugar a miembros del hogar de 15 a 5; 4231 = Acompañamiento y traslados a centros de atención de salud a miembros del hogar d; 4330 = Acompañamiento y traslados a cualquier otro lugar a miembros del hogar de 60 año; 4331 = Acompañamiento y traslados a centros de atención de salud a miembros del hogar d; 4332 = Acompañamiento y traslados para gestiones legales, administrativas y financieras; 4410 = Otras actividades de cuidado a miembros del hogar con discapacidad o dependencia; 4411 = Dar de comer, bañar y arreglar a miembros del hogar con discapacidad o dependenc; 4412 = Jugar, conversar o leer con miembros del hogar con discapacidad o dependencia pe; 4413 = Estar pendiente de miembros del hogar con discapacidad o dependencia permanente; 4421 = Cuidado temporal de salud a miembros del hogar con discapacidad o dependencia pe; 4422 = Cuidado permanente de salud a miembros del hogar con discapacidad o dependencia; 4430 = Acompañamiento y traslado a cualquier otro lugar a miembros del hogar con discap; 4431 = Acompañamiento y traslado a centros de atención de salud a miembros del hogar co"
